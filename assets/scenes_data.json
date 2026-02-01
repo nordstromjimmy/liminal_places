@@ -1,0 +1,121 @@
+{
+  "scenes": [
+    {
+      "id": "scene_001",
+      "title": "Field",
+      "description": "Snow on Field in Countryside",
+      "author": "Damir K",
+      "link": "https://www.pexels.com/@damir/",
+      "imagePath": "assets/scenes/scene_001.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_002",
+      "title": "Wing",
+      "description": "Plane wing in sunset",
+      "author": "Adrien Olichon",
+      "link": "https://www.pexels.com/sv-se/@adrien-olichon-1257089/",
+      "imagePath": "assets/scenes/scene_002.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_003",
+      "title": "Single Chair",
+      "description": "A Single Chair On a Meadow Under a Clear Blue Sky",
+      "author": "Idris Kurt",
+      "link": "https://www.pexels.com/@i-dris-kurt-226643497/",
+      "imagePath": "assets/scenes/scene_003.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_004",
+      "title": "Window View",
+      "description": "A view from a window",
+      "author": "Nico Knaack",
+      "link": "https://unsplash.com/@xoxnk",
+      "imagePath": "assets/scenes/scene_004.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_005",
+      "title": "Temple",
+      "description": "A temple high in the foggy mountains of China.",
+      "author": "Andreas Haubold",
+      "link": "https://unsplash.com/@andreas_haubold",
+      "imagePath": "assets/scenes/scene_005.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_006",
+      "title": "Street Lights",
+      "description": "Dimly lit path through fog",
+      "author": "Adrian Mag",
+      "link": "https://unsplash.com/@l2space",
+      "imagePath": "assets/scenes/scene_006.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_007",
+      "title": "Foggy Road",
+      "description": "A road disappearing into the fog.",
+      "author": "Benjamin Lehman",
+      "link": "https://unsplash.com/@abject",
+      "imagePath": "assets/scenes/scene_007.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_008",
+      "title": "Mirrored City",
+      "description": "A city sunset is reflected in a puddle on the side of the road.",
+      "author": "Benjamin Lehman",
+      "link": "https://unsplash.com/@abject",
+      "imagePath": "assets/scenes/scene_008.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_009",
+      "title": "Forest Road",
+      "description": "A decrepit road that runs through an overgrown forest.",
+      "author": "Benjamin Lehman",
+      "link": "https://unsplash.com/@abject",
+      "imagePath": "assets/scenes/scene_009.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_010",
+      "title": "Temple",
+      "description": "Byodo-In Temple Near a Mountain",
+      "author": "Aleksey Kuprikov",
+      "link": "https://www.pexels.com/@aleksey-kuprikov-1883853/",
+      "imagePath": "assets/scenes/scene_010.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_011",
+      "title": "Lonely Tree",
+      "description": "Tree on a hill side",
+      "author": "Adrian Mag",
+      "link": "https://unsplash.com/@l2space",
+      "imagePath": "assets/scenes/scene_011.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_012",
+      "title": "Mountains",
+      "description": "Corsican mountains",
+      "author": "Adrian Mag",
+      "link": "https://unsplash.com/@l2space",
+      "imagePath": "assets/scenes/scene_012.jpg",
+      "isFavorite": false
+    },
+    {
+      "id": "scene_013",
+      "title": "City View",
+      "description": "City View Under a Blue Sky Behind a Tree",
+      "author": "Aleksey Kuprikov",
+      "link": "https://www.pexels.com/@aleksey-kuprikov-1883853/",
+      "imagePath": "assets/scenes/scene_013.jpg",
+      "isFavorite": false
+    }
+  ]
+}
